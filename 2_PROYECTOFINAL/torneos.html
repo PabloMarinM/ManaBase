@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Torneos</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="icon" href="src/favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>MANA BASE</h1>
+            <a href="index.html">Inicio</a>
+            <a href="catalogo.html">Catalogo</a>
+            <a href="torneos.html">Torneos</a>
+            <a href="contacto.html">Contacto</a>
+            <div class="social">
+                <img src="src/instagram.png" alt="instagram">
+                <img src="src/youtube.png" alt="youtube">
+                <img src="src/twitter.png" alt="twitter">
+                <img src="src/facebook.png" alt="facebook">
+            </div>
+        </nav>
+    </header>
+
+    <section>
+        <h1>Inscripciones Torneos Físicos en Tienda</h1>
+    </section>
+
+    <main class="torneos">
+        <div class="cajatorneos">
+            <form action="registro.php" method="post">
+
+              
+                <div class="secciontorneos">
+                    <div class="contenidotorneos">
+                        <h2>Selecciona tu Género</h2>
+                        <label><input type="checkbox" name="genero[]" value="masculino"> Masculino</label><br>
+                        <label><input type="checkbox" name="genero[]" value="femenino"> Femenino</label><br>
+                        <label><input type="checkbox" name="genero[]" value="otro"> Otro</label>
+                    </div>
+                </div>
+
+              
+                <div class="secciontorneos">
+                    <div class="contenidotorneos">
+                        <h2>Elige tu Torneo</h2>
+                        <select name="Torneos">
+                            <optgroup label="TCG's">
+                                <option value="Magic The Gathering">Magic The Gathering</option>
+                                <option value="Yu-Gi-Oh">Yu-Gi-Oh</option>
+                                <option value="Star Wars">Star Wars</option>
+                                <option value="Lorcana">Lorcana</option>
+                                <option value="Pokemon">Pokémon</option>
+                                <option value="RiftBound">RiftBound</option>
+                                <option value="OnePiece">One Piece</option>
+                                <option value="Digimon">Digimon</option>
+                            </optgroup>
+                            <optgroup label="Miniaturas">
+                                <option value="Warhammer 40K">Warhammer 40K</option>
+                                <option value="Warhammer Age of Sigmar">Age of Sigmar</option>
+                                <option value="Warhammer The Old World">The Old World</option>
+                                <option value="Malifoux">Malifoux</option>
+                                <option value="Blood Bowl">Blood Bowl</option>
+                            </optgroup>
+                        </select>
+                    </div>
+                </div>
+
+               
+                <div class="secciontorneos">
+                    <div class="contenidotorneos">
+                        <p>Añade tu Lista</p>
+                        <textarea name="inscripcion" rows="10" cols="50" placeholder="Escriba su lista"></textarea>
+                    </div>
+                </div>
+
+              
+                <div class="secciontorneos">
+                    <div class="contenidotorneos">
+                        <h2>Registro de Usuario</h2>
+                        <p>Usuario: <input type="text" name="usuario" placeholder="Tu nombre"></p>
+                        <p>Correo: <input type="email" name="correo" placeholder="Tu correo"></p>
+                        <div class="botonestorneo">
+                            <input type="submit" value="Registrar">
+                            <input type="reset" value="Borrar">
+                        </div>
+                    </div>
+                </div>
+
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-contenido">
+            <img src="src/logo.png" alt="ManaBase" class="footer-imagen">
+            <p class="footer-centro">© ManaBase | Página desarrollada por Pablo Marín Martos</p>
+            <p class="footer-horario">Horario: Lunes a Domingo de 10:00 a 21:00</p>
+        </div>
+    </footer>
+</body>
+</html>

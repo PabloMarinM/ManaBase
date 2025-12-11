@@ -1,0 +1,479 @@
+/* DISEÑO Y ESTILOS GENERALES */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color:#1B1A2A;
+  color: #F5F5F5;
+  font-family: "Roboto Condensed", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+h1 {
+  color:#D4AF37;
+  text-align: center;
+  margin:20px;
+}
+
+label {
+  color: #1B1A2A;
+  font-weight: bold;
+}
+
+input {
+  padding: 10px;
+  width: 250px;
+  font-size: 16px;
+  background-color:#000;
+  color: #fff8dc;
+  border: 2px solid #c9b037;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+button {
+  background: linear-gradient(90deg, #FFD700, #FFA500);
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* DISEÑO DE LA CABEZERA Y LA NAVEGACIÓN HEADER / NAV */
+header {
+  background-color: #262542;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 15px 40px;
+  background-color:#262542;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+}
+
+nav h1 {
+  position: absolute;
+  left: 40px;
+  color:#D4AF37;
+}
+
+nav a {
+  color:#F5F5F5;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color:#D4AF37;
+}
+
+.social {
+  position: absolute;
+  right: 40px;
+  display: flex;
+  align-items: center;
+}
+
+.social img {
+  width: 24px;  
+  margin-left: 12px;
+  cursor: pointer;
+  transition: transform 0.3s ease, filter 0.3s ease;
+  filter: brightness(0.8);
+}
+
+social img:hover {
+  transform: scale(1.15);
+  filter: brightness(1.2) drop-shadow(0 0 5px #7833e6);
+}
+
+/* DISEÑO DE LA DISPOSICIÓN GENERAL */
+main {
+  display:flex;
+  flex-direction: row;
+}
+
+.caja {
+  display: flex;
+  flex-wrap: wrap;      
+  justify-content: center;
+  gap: 20px;
+}
+
+/* DISEÑO DE LA PAGINA DE TORNEOSTORNEOS */
+
+.torneos {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+.torneos h1 {
+  color: #D4AF37;
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+}
+
+.cajatorneos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.secciontorneos {
+  flex: 1 1 350px;
+  min-height: 280px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #926ecd 0%, #272540 100%);
+  border: 2px solid #D4AF37;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.secciontorneos:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.5);
+}
+
+.contenidotorneos {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.contenidotorneos h2 {
+  color: #D4AF37;
+  font-size: 20px;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.contenidotorneos p {
+  color: #D4AF37;
+  font-size: 14px;
+  text-align: center;
+  margin: 10px 0;
+}
+
+.botonestorneo {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+  margin-left: 10px;
+  width: 90%;
+}
+
+/* DISEÑO DE LAS SECCIONES (1 a 6) DEL INDEX */
+
+.seccion,
+.seccion2,
+.seccion3,
+.seccion4,
+.seccion5,
+.seccion6 {
+  width: 500px;
+  height: 400px;
+  border-radius: 16px;
+  border: 2px solid #c9a227;
+  box-shadow: 18px 10px 5px rgba(2,2,2,0.73);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column; 
+  margin:15px;
+}
+
+.seccion:hover,
+.seccion2:hover,
+.seccion3:hover,
+.seccion4:hover,
+.seccion5:hover,
+.seccion6:hover {
+  transform: translateY(5px);
+}
+
+/* DISEÑO DEL FONDO DE LOS DIV CON IMAGENERES */
+.fondo-imagen  { background-image: url('src/funkos.png'); }
+.fondo-imagen2 { background-image: url('src/juegosmesa.jpg'); }
+.fondo-imagen3 { background-image: url('src/juegosrol.jpg'); }
+.fondo-imagen4 { background-image: url('src/merchandising.jpg'); }
+.fondo-imagen5 { background-image: url('src/tcgs.jpg'); }
+.fondo-imagen6 { background-image: url('src/articulos.jpg'); }
+
+.fondo-imagen,
+.fondo-imagen2,
+.fondo-imagen3,
+.fondo-imagen4,
+.fondo-imagen5,
+.fondo-imagen6 {
+  flex: 1; 
+  background-size: cover;
+  background-position: center;
+}
+
+/* DISEÑO DEL CONTENIDO DEL LOS DIV DEL INDEX */
+.contenido,
+.contenido2,
+.contenido3,
+.contenido4,
+.contenido5,
+.contenido6 {
+  flex: 1; 
+  background-color:#4b4976;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.contenido h2,
+.contenido2 h2,
+.contenido3 h2,
+.contenido4 h2,
+.contenido5 h2,
+.contenido6 h2 {
+  color: #D4AF37;
+  font-size: 20px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.contenido p,
+.contenido2 p,
+.contenido3 p,
+.contenido4 p,
+.contenido5 p,
+.contenido6 p {
+  color:#ffffff;
+  font-size: 14px;
+  text-align: center;
+  margin: 10px 0;
+}
+
+/* DISEÑO DE BOTONES */
+.botones {
+  display:flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-top:10px;
+}
+
+.botones button:hover {
+  background-color: #7833e6;
+}
+
+.seccion button {
+  width: 100%;
+  border-radius: 8px;
+  background-color:#D4AF37;
+  color: #1B1A2A;
+}
+
+/* DISEÑO DE LA PAGINA CONTACTO */
+
+.contacto {
+  margin: 50px;
+}
+
+.tabla-contacto {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #262542;
+  border: 3px solid #D4AF37;
+  border-radius: 16px;
+  box-shadow: 0 10px 24px rgba(0,0,0,0.6);
+  margin: 50px 0;
+}
+
+.info-contacto {
+  width: 60%;
+  padding: 40px;
+  text-align: left;
+  vertical-align: top;
+  color: #F5F5F5;
+  border-right: 1px solid rgba(212, 175, 55, 0.3);
+  font-size: 1.1rem;
+}
+
+.info-contacto h1 {
+  color: #D4AF37;
+  font-size: 1.8rem;
+  text-align: left;
+}
+
+.info-contacto p {
+  color: #C0C0C0;
+  font-size: 1.1rem;
+  margin: 8px 0;
+}
+
+.mapa-contacto {
+  width: 40%;
+  padding: 40px;
+  text-align: center;
+  vertical-align: middle;
+  border-left: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.mapa-contacto img {
+  width: 500px;
+  border: 3px solid #D4AF37;
+  border-radius: 12px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.5);
+  transition: transform 0.3s ease;
+}
+
+.mapa-contacto img:hover {
+  transform: scale(1.08);
+}
+
+/* DISEÑO DE LA PAGINA CATÁLOGO */
+
+.catalogo {
+  display: flex;
+  flex-direction: column;
+  gap:30px;
+  width: 100%;
+  margin: 20px auto;
+  align-items: center;
+}
+
+.catalogo-productos {
+  width: 80%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background-color: #262542;
+  border: 3px solid #D4AF37;
+  border-radius: 16px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.6);
+  margin: 0 auto;
+  text-align: center;
+}
+
+.catalogo-productos td {
+  width: 33.33%;
+  padding: 20px;
+  vertical-align: top;
+  border-right: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.catalogo-productos td:last-child {
+  border-right: none;
+}
+
+.catalogo-productos img {
+  width: 160px;
+  height: 160px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.catalogo-productos h3 {
+  font-size: 1.2rem;
+  margin: 10px 0;
+  color: #F5F5F5;
+}
+
+.catalogo-productos p {
+  font-size: 1rem;
+  margin: 8px 0;
+  color: #F5F5F5;
+}
+
+.catalogo-productos button {
+  background-color: #D4AF37;
+  color: #262542;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.catalogo-productos button:hover {
+  background-color: #bfa233;
+}
+
+/* DISEÑO DEL OVERLAY */
+
+#overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0,0,0,0.85);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  font-size: 24px;
+  display: none; 
+}
+
+#overlay img {
+  width: 200px; 
+}
+
+/* CONTENEDOR PRINCIPAL */
+.recogida {
+    background: rgba(0, 0, 0, 0.65);
+    border: 2px solid #D4AF37;
+    border-radius: 20px;
+    padding: 40px;
+    width: 80%;
+    max-width: 800px;
+    margin: 40px auto;
+    color: white;
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+    backdrop-filter: blur(6px);
+    text-align: center;
+    animation: aparecer 0.6s ease-out;
+}
+
+footer {
+  background-color:#262542;
+  padding: 20px;
+  color:#C0C0C0;
+  border-top: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.footer-contenido {
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-imagen {
+  width:100px;
+}
+
+.footer-centro {
+  font-size: 14px;
+  text-align: center;
+}

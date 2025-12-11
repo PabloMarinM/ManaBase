@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="icon" href="src/favicon.ico" type="imagen/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Catalogo</title>  
+    
+    <script>
+        
+        function mostrarerror() {
+        document.getElementById("overlay").style.display = "flex";
+        }
+
+        function cerrar() {
+        document.getElementById("overlay").style.display = "none";
+            
+        }
+    </script>
+    
+</head>
+<body>
+    <header>
+    <nav>
+        <h1> MANA BASE</h1>
+        
+        <a href="index.html">Inicio</a>
+        <a href="catalogo.html">Catalogo</a>
+        <a href="torneos.html">Torneos</a>
+        <a href="contacto.html">Contacto</a>
+
+        <div class="social">
+            <img src="src/instagram.png" alt="instagram">
+            <img src="src/youtube.png" alt="youtube">
+            <img src="src/twitter.png" alt="twitter">
+            <img src="src/facebook.png" alt="facebook">
+
+        </div>
+    </nav>
+    </header>
+    <main>
+        <div class="catalogo">
+        <h1>Funko Pop's</h1>
+        <table class="catalogo-productos">
+            <tr>
+                <td>
+                    <img src="src/harry.png" alt="Funko Harry Potter">
+                    <h2>Funko Pop! Harry Potter con Varita</h2>
+                    <p class="precio">14,99 €</p>
+                    <button onclick="mostrarerror()">Comprar ahora</button>
+
+                    <div id="overlay">
+                        <div>Página de compras en creación</div>
+                            <img src="src/errores.webp" alt="Imagen de error">
+                            <button onclick="cerrar()">Cerrar</button>
+                    </div>
+                </td>
+                <td>
+                    <img src="src/vader.png" alt="Funko Dark Vader">
+                    <h2>Funko Pop! Darth Vader – Star Wars</h2>
+                    <p class="precio">16,99 €</p>
+                    <button onclick="mostrarerror()">Comprar ahora</button>
+                    
+                        <div id="overlay">
+                            <div>Página de compras en creación</div>
+                            <img src="src/errores.webp" alt="Imagen de error">
+                            <button onclick="cerrar()">Cerrar</button>                
+                </td>
+                <td>
+                    <img src="src/spiderman.png" alt="Funko Spiderman">
+                    <h2>Funko Pop! Spider-Man (Marvel)</h2>
+                    <p class="precio">15,99 €</p>
+                    <button onclick="mostrarerror()">Comprar ahora</button>
+
+                        <div id="overlay">
+                            <div>Página de compras en creación</div>
+                            <img src="src/errores.webp" alt="Imagen de error">
+                            <button onclick="cerrar()">Cerrar</button>                
+                </td>
+            </tr>
+        </table>
+        <h1>Juegos de Mesa</h1>
+        <table class="catalogo-productos">
+            <tr>    
+                <td>
+                    <img src="src/bruma.png" alt="Nacidos de la bruma">
+                    <h2>Nacidos de la Bruma</h2>
+                    <p class="precio">39,99 €</p>
+                    <button onclick="mostrarerror()">Comprar ahora</button>
+
+                        <div id="overlay">
+                            <div>Página de compras en creación</div>
+                            <img src="src/errores.webp" alt="Imagen de error">
+                            <button onclick="cerrar()">Cerrar</button>                
+                </td>
+                <td>
+                    <img src="src/catan.png" alt="Catan">
+                    <h2>Catan – El Juego</h2>
+                    <p class="precio">49,99 €</p>
+                    <button onclick="mostrarerror()">Comprar ahora</button>
+
+                        <div id="overlay">
+                            <div>Página de compras en creación</div>
+                            <img src="src/errores.webp" alt="Imagen de error">
+                            <button onclick="cerrar()">Cerrar</button>                
+                </td>
+                <td>
+                    <img src="src/lacuenta.png" alt="La cuenta">
+                    <h2>La Cuenta</h2>
+                    <p class="precio">12,99 €</p>
+                    <button onclick="mostrarerror()">Comprar ahora</button>
+
+                        <div id="overlay">
+                            <div>Página de compras en creación</div>
+                            <img src="src/errores.webp" alt="Imagen de error">
+                            <button onclick="cerrar()">Cerrar</button>                
+                </td>
+            </tr>
+        </table>
+        <h1>Juegos de Rol</h1>
+        <table class="catalogo-productos">
+            <tr>
+                <td>
+                    <img src="src/hero.png" alt="Hero Quest">
+                    <h2>Hero Quest</h2>
+                    <p class="precio">75,00 €</p>
+                    <button onclick="mostrarerror()">Comprar ahora</button>
+
+                        <div id="overlay">
+                            <div>Página de compras en creación</div>
+                            <img src="src/errores.webp" alt="Imagen de error">
+                            <button onclick="cerrar()">Cerrar</button>                
+                </td>
+                <td>
+                    <img src="src/quest.png" alt="Hero">
+                    <h2>Munchkin Quest</h2>
+                    <p class="precio">24,95 €</p>
+                    <button onclick="mostrarerror()">Comprar ahora</button>
+
+                        <div id="overlay">
+                            <div>Página de compras en creación</div>
+                            <img src="src/errores.webp" alt="Imagen de error">
+                            <button onclick="cerrar()">Cerrar</button>                
+                </td>
+                <td>
+                    <img src="src/path.png" alt="Path">
+                    <h2>PathFinder</h2>
+                    <p class="precio">15,99 €</p>
+                    <button onclick="mostrarerror()">Comprar ahora</button>
+
+                        <div id="overlay">
+                            <div>Página de compras en creación</div>
+                            <img src="src/errores.webp" alt="Imagen de error">
+                            <button onclick="cerrar()">Cerrar</button>                
+                </td>
+            </tr>
+        </table>
+        <h1>Merchandising</h1>
+        <table class="catalogo-productos">
+            <tr>
+                <td>
+                    <img src="src/tazas.webp" alt="Tazas">
+                    <h2>Tazas de series y películas</h2>
+                    <p class="precio">9,99€</p>
+                    <button onclick="mostrarerror()">Comprar ahora</button>
+
+                        <div id="overlay">
+                            <div>Página de compras en creación</div>
+                            <img src="src/errores.webp" alt="Imagen de error">
+                            <button onclick="cerrar()">Cerrar</button>                
+                </td>
+                <td>
+                    <img src="src/varitas.png" alt="Varitas Harry Potter">
+                    <h2>Varitas Saga Harry Potter</h2>
+                    <p class="precio">16,99€/u</p>
+                    <button onclick="mostrarerror()">Comprar ahora</button>
+
+                        <div id="overlay">
+                            <div>Página de compras en creación</div>
+                            <img src="src/errores.webp" alt="Imagen de error">
+                            <button onclick="cerrar()">Cerrar</button>                
+                </td>
+                <td>
+                    <img src="src/laser.png" alt="Espada Laser">
+                    <h2>Sable Laser - Star Wars</h2>
+                    <p class="precio">18,99 €</p>
+                    <button onclick="mostrarerror()">Comprar ahora</button>
+
+                        <div id="overlay">
+                            <div>Página de compras en creación</div>
+                            <img src="src/errores.webp" alt="Imagen de error">
+                            <button onclick="cerrar()">Cerrar</button>                
+                </td>
+            </tr>
+        </table>
+        <h1>TCG's</h1>
+        <table class="catalogo-productos">
+            <tr>
+                <td>
+                    <img src="src/pokemon.png" alt="Caja Pokemon">
+                    <h2>Caja sobres Pokemon</h2>
+                    <p class="precio">174,99 €</p>
+                    <button onclick="mostrarerror()">Comprar ahora</button>
+
+                        <div id="overlay">
+                            <div>Página de compras en creación</div>
+                            <img src="src/errores.webp" alt="Imagen de error">
+                            <button onclick="cerrar()">Cerrar</button>                
+                </td>
+                <td>
+                    <img src="src/mazo.png" alt="Mazo Commander">
+                    <h2>Mazo Commander MH3 </h2>
+                    <p class="precio">99,99 €</p>
+                    <button onclick="mostrarerror()">Comprar ahora</button>
+
+                        <div id="overlay">
+                            <div>Página de compras en creación</div>
+                            <img src="src/errores.webp" alt="Imagen de error">
+                            <button onclick="cerrar()">Cerrar</button>                
+                </td>
+                <td>
+                    <img src="src/wars.png" alt="Caja Star Wars">
+                    <h2>Caja sobres Star Wars</h2>
+                    <p class="precio">89,99 €</p>
+                    <button onclick="mostrarerror()">Comprar ahora</button>
+
+                        <div id="overlay">
+                            <div>Página de compras en creación</div>
+                            <img src="src/errores.webp" alt="Imagen de error">
+                            <button onclick="cerrar()">Cerrar</button>                
+                </td>
+            </tr>
+        </table>
+        <h1>Accesorios TCG's</h1>
+        <table class="catalogo-productos">
+            <tr>
+                <td>
+                    <img src="src/caja.png" alt="Cajas">
+                    <h2>Caja TCG's</h2>
+                    <p class="precio">34,99 €</p>
+                    <button onclick="mostrarerror()">Comprar ahora</button>
+
+                        <div id="overlay">
+                            <div>Página de compras en creación</div>
+                            <img src="src/errores.webp" alt="Imagen de error">
+                            <button onclick="cerrar()">Cerrar</button>                
+                </td>
+                <td>
+                    <img src="src/fundas.png" alt="Fundas">
+                    <h2>Fundas para Mazos</h2>
+                    <p class="precio">5,99€</p>
+                    <button onclick="mostrarerror()">Comprar ahora</button>
+
+                        <div id="overlay">
+                            <div>Página de compras en creación</div>
+                            <img src="src/errores.webp" alt="Imagen de error">
+                            <button onclick="cerrar()">Cerrar</button>                
+                </td>
+                <td>
+                    <img src="src/tapete.png" alt="Tapetes">
+                    <h2>Tapetes TCG's</h2>
+                    <p class="precio">11,99 €</p>
+                    <button onclick="mostrarerror()">Comprar ahora</button>
+
+                        <div id="overlay">
+                            <div>Página de compras en creación</div>
+                            <img src="src/errores.webp" alt="Imagen de error">
+                            <button onclick="cerrar()">Cerrar</button>                
+                </td>
+            </tr>
+        </table>
+        </div>
+    </main>
+    
+    <footer>
+      <div class="footer-contenido">
+        <img src="src/logo.png" alt="ManaBase" class="footer-imagen">
+        <p class="footer-centro">© ManaBase | Página desarrollada por Pablo Marín Martos</p>
+        <p class="footer-horario">Horario: Lunes a Domingo de 10:00 a 21:00</p>
+        </div>
+    </footer>
+</body>
+</html>
